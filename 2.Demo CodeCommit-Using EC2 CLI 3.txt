@@ -1,0 +1,131 @@
+Codecommit demo using CLI:
+
+1.Create an EC2:
+
+Select AMI as Amazon linux2 AMI kernel version 5.5
+Select Instance type as t2.micro
+Create a keypair
+Create a security group
+Launch an instance
+
+
+2.Create an IAM role:
+
+Create a role to communicate EC2 to CodeCommit:
+Create a role with "AWSCodeCommitFullAccess" and attach it to EC2 instance
+
+
+3.Create a repository in CodeCommit using GUI
+
+This is an empty repository and we can connect this repository using three methods, HTTPS, SSH and HTTPS(GRC)
+We will use HTTPS
+
+
+
+4.Connect to your EC2 instance console and execute below commands:
+
+
+sudo su 
+[Change to root user]
+
+git
+[check the git installation]
+
+yum install git
+[install git command]
+
+git --version
+[Check the git version]
+
+
+Go to your repository, myrepo and from down select "Clone HTTPS". It will generate below URL, copy this URL and paste it in EC2.
+
+git clone https://git-codecommit.us-east-1.amazonaws.com/v1/repos/myrepo
+[git clone URL of your repo]
+[Clone your git repository myrepo to your local machine] 
+
+This requires you to enter username and password. How will you get these details
+Go to IAM service, select a particular IAM user, because these credentials are specific to specific IAM user
+Go to security credentials there you can generate the GIT credentials for HTTPS. You will get username and password.
+Enter the username and password
+
+
+
+cd myrepo
+[change the directory to go inside your repository myrepo] 
+
+vi file1.py
+[Create a python file]
+
+print("welcome to Devops session")
+[Enter the content]
+
+:wq
+save and quit (:wq)
+
+
+NOTE: In order to execute the python file, enter the command python file1.py 
+
+git add file1.py
+[git add name of the file, It adds file file1.py to the staging area}
+
+git status
+[To git status]
+
+git commit -m "Add file1.py file"
+[commit the changes to the working directory]
+
+git push
+[push local repository content to a remote repository]
+
+Enter username and password
+
+You can refresh your repository there you can see file1.py is pushed
+
+
+Now if you want to modify the file and commit the changes:
+
+vi file.py
+
+print("welcome to Devops session, i am working on codecommit")
+
+Save and quit(:wq)
+
+git status
+
+git add file1.py
+
+git commit -m "Modified file1.py file"
+
+git push
+[The git push command is used to upload local repository content to a remote repository]
+
+Enter username and password
+
+You can refresh your repository there you can see file1.py is updated
+
+
+
+NOTE:
+
+git add:
+The git add command adds a change in the working directory to the staging area. 
+It tells Git that you want to include updates to a particular file in the next commit. 
+However, git add doesn't really affect the repository in any significant way—changes are not actually recorded until you run git commit.
+
+
+
+git commit -m "Message":
+Commit a snapshot of all changes in the working directory. 
+This only includes modifications to tracked files (those that have been added with git add at some point in their history). 
+git commit -m "commit message" A shortcut command that immediately creates a commit with a passed commit message.
+
+
+git push:
+The git push command is used to upload local repository content to a remote repository. 
+Pushing is how you transfer commits from your local repository to a remote repo. 
+It's the counterpart to git fetch, but whereas fetching imports commits to local branches, pushing exports commits to remote branches.
+
+
+
+

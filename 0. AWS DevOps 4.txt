@@ -1,0 +1,359 @@
+ABOUT AWS
+- Amazon Web Services (AWS) is the world’s most comprehensive and broadly adopted cloud platform, offering over 200 fully featured services 
+  from data centers globally. 
+
+- Millions of customers — including the fastest-growing startups, largest enterprises, and leading government agencies — are using 
+  AWS to lower costs, become more agile, and innovate faster.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+SDLC:
+
+Waterfall model SDLC Model:
+
+- The Waterfall model is a linear, sequential software development lifecycle (SDLC) approach where each phase must be completed before the next begins. 
+
+- It's like a waterfall, with water flowing sequentially down the steps. 
+
+- This model is characterized by a structured, step-by-step approach with clear phases like requirements analysis, 
+  design, implementation, testing, deployment, and maintenance. 
+
+
+
+Different Phases of Waterfall Model:
+
+1.Requirement Analysis:
+  Requirement Analysis and specification phase aims to understand the exact requirements of the customer and document them properly.
+
+
+2.Design:
+  The goal of this Software Design Phase is to convert the requirements acquired in the SRS into a format that can be coded in a programming language. 
+  It includes high-level and detailed design.
+
+
+3.Development
+  In the Development Phase software design is translated into source code using any suitable programming language. 
+  Thus each designed module is coded. The unit testing phase aims to check whether each module is working properly or not. 
+
+
+4.Testing
+  Testing: Integration of different modules is undertaken soon after they have been coded and unit tested. 
+  Integration of various modules is carried out incrementally over several steps. During each integration step, previously 
+  planned modules are added to the partially integrated system and the resultant system is tested. 
+  Finally, after all the modules have been successfully integrated and tested, the full working system is obtained and system 
+  testing is carried out on this.
+
+
+5.Deployment: Once the software has been thoroughly tested, it’s time to deploy it to the customer or end-users. 
+  This means making the software ready and available for use, often by moving it to a live or staging environment.
+  During this phase, we also focus on helping users get comfortable with the software by providing training, 
+  setting up necessary environments, and ensuring everything is running smoothly. The goal is to make sure the system works as 
+  expected in real-world conditions and that users can start using it without any hitches.
+
+
+5. Maintenance
+   In Maintenance Phase is the most important phase of a software life cycle. 
+   The effort spent on maintenance is 60% of the total effort spent to develop a full software.
+
+
+
+
+
+
+
+Key Features of the Waterfall Model:
+
+- Sequential Phases: 
+  Each phase is dependent on the previous one, and the project progresses in a linear manner. 
+
+- Clear Phases: 
+  The project is divided into well-defined phases with distinct goals. 
+
+- Documentation: 
+  Strong emphasis on documenting requirements, design, and implementation. 
+
+- Predictable Milestones: 
+  Clear objectives and deadlines for each phase allow for more predictable timelines.
+ 
+- Minimal Changes: 
+  Once requirements are defined, changes are discouraged, as they can disrupt the sequential flow. 
+
+
+
+
+
+When to Use the Waterfall Model:
+
+- Small Projects with Well-Defined Requirements:
+  It's well-suited for projects where requirements are clear, stable, and unlikely to change. 
+
+
+
+
+Limitations of the Waterfall Model:
+
+- Rigidity:
+  May not be suitable for projects with evolving requirements or rapid changes. 
+
+- Late Testing:
+  Testing is done after all development is complete, which can be time-consuming and costly to identify and fix issues. 
+
+- Difficult Backtracking:
+  It can be challenging to go back to previous phases to address errors or changes. 
+
+
+
+
+
+
+Agile SDLC Model:
+
+The Agile model is a software development approach that emphasizes flexibility and adaptability by breaking down projects into smaller, iterative phases called "sprints" Instead of delivering a complete product at the end, 
+
+Agile teams deliver working software increments in regular cycles, allowing for continuous feedback and improvement. 
+
+This iterative process, combined with a focus on collaboration and customer input, makes Agile well-suited for projects where requirements are likely to change or evolve over time. 
+
+
+
+Key Characteristics:
+
+- Iterative and Incremental:
+  Projects are divided into smaller time-boxed iterations (sprints) where a working increment of the software is delivered after each iteration. 
+ 
+- Customer Collaboration:
+  Frequent interaction with customers and stakeholders ensures that the final product meets their needs. 
+
+- Flexibility and Adaptability:
+  The Agile model can accommodate changes in requirements and scope throughout the project lifecycle. 
+
+
+
+
+Benefits of the Agile Model:
+
+- Faster Time to Market:
+  Delivering incremental features allows for quicker feedback and adaptation to changing market demands. 
+
+- Improved Collaboration:
+  Frequent communication and collaboration between team members and customers lead to better outcomes. 
+
+- Reduced Risk:
+  Iterative development and early testing help identify and address potential issues early on. 
+
+- Increased Customer Satisfaction:
+  Continuous feedback and involvement of stakeholders ensure that the final product meets their needs. 
+
+- Adaptability to Change:
+  The Agile model is well-suited for projects where requirements are likely to change. 
+
+
+
+
+
+Popular Agile Methodologies:
+
+Several Agile methodologies are commonly used, including: 
+
+- Scrum:
+  A popular framework that uses sprints and daily meetings to facilitate collaboration and progress.
+
+- Extreme Programming (XP):
+  An Agile methodology that emphasizes code quality, testing, and continuous integration.
+
+- Kanban:
+  A visual workflow management system that helps teams track and manage work.
+
+
+
+--------------------------
+
+
+AWS DevOps:
+
+DevOps is a basically culture or a practice That you are adapting in your organization that will increase the 
+ability to deliver the software or application quickly.
+
+
+Let say a XYZ company is taking 10 days to deliver an application(Pubg) from V1 to V2.
+If you are delivering this application in 1 day instead of 10 days that is devops.
+
+
+DevOps not only includes delivery, it includes entire process of CI/CD.
+
+
+DevOps is a cultural and practical approach that bridges the gap between software development (Dev) and IT operations (Ops) teams, fostering collaboration and automation to deliver software faster and more reliably. 
+
+It emphasizes shared responsibility, continuous integration and delivery (CI/CD), and a culture of automation to improve the software development lifecycle. 
+ 
+
+
+Key aspects of DevOps:
+
+- Collaboration:
+  Breaking down silos between development and operations teams to encourage communication and shared goals. 
+
+- Automation:
+  Automating tasks like testing, deployment, and infrastructure provisioning to streamline the process and reduce manual effort. 
+
+- Continuous Integration/Continuous Delivery (CI/CD):
+  Regularly integrating code changes and automating the deployment process to enable faster release cycles. 
+
+- Shared Responsibility:
+  All team members, including developers and operations staff, are responsible for the quality and reliability of the software. 
+
+
+
+NOTE:
+Silos:
+In DevOps, silos refer to isolated departments, teams, or even individual workers who don't effectively communicate, share information, or collaborate with others. This lack of integration can lead to inefficiencies, duplicated efforts, and slower delivery of software and services. 
+
+
+
+
+Benefits of DevOps:
+
+- Faster Release Cycles:
+  CI/CD and automation allow for quicker delivery of software updates. 
+
+- Improved Quality:
+  Automated testing and continuous monitoring help identify and resolve issues earlier in the development process. 
+
+- Increased Efficiency:
+  Automation reduces manual tasks and streamlines workflows, leading to greater efficiency. 
+
+- Better Collaboration:
+  Cross-functional teams work together more effectively, resulting in better communication and shared understanding. 
+
+- Enhanced Reliability:
+  Automated testing and deployment processes ensure greater reliability and stability of software releases. 
+
+
+
+-------------------------
+
+
+AWS CI/CD:
+
+An AWS CI/CD (Continuous Integration/Continuous Delivery) pipeline is an automated process that builds, tests, and deploys software releases. 
+
+It uses AWS services like CodePipeline to model, visualize, and automate the software release stages. 
+
+This helps streamline the software development lifecycle, reducing manual errors and speeding up the release process. 
+
+
+
+Key Concepts:
+
+Continuous Integration (CI):
+Automates the process of integrating code changes from multiple developers into a shared repository. Each code push triggers automated builds and tests. 
+
+Continuous Delivery (CD):
+Focuses on deploying application artifacts to staging environments for testing, and eventually to production environments. CD can be fully automated or include manual approvals at critical stages. 
+
+AWS CodePipeline:
+A managed service that helps you create, visualize, and automate your CI/CD pipelines. 
+
+Stages:
+A CI/CD pipeline is structured into stages, each representing a logical unit in the delivery process (e.g., Source, Build, Test, Deploy). 
+
+Actions:
+Within each stage, you define actions that specify the tasks to be performed (e.g., building the application, running tests, deploying to an environment).
+
+
+
+
+Benefits of using AWS CI/CD:
+
+Faster Releases:
+Automating the release process speeds up the delivery of new features and bug fixes. 
+
+Reduced Errors:
+Automation minimizes manual errors and ensures a consistent release process. 
+
+Improved Quality:
+Testing is integrated into the pipeline, ensuring that code changes are thoroughly tested before deployment. 
+
+Streamlined Workflow:
+CI/CD promotes a DevOps culture by automating tasks and fostering collaboration between development and operations teams. 
+
+
+
+
+
+
+
+How it works:
+
+1. Source:
+Code changes are pushed to a source code repository (e.g., GitHub, AWS CodeCommit). 
+
+2. Build:
+The source code is built into a deployable artifact (e.g., a Docker image, a JAR file). 
+
+3. Test:
+The artifact is tested in various environments (e.g., unit tests, integration tests, performance tests). 
+
+4. Deploy:
+The tested artifact is deployed to different environments (e.g., staging, production). 
+
+
+
+
+AWS CodePipeline is a key component in this process, allowing you to:
+
+Model the pipeline:
+Define the stages and actions in your pipeline visually using the AWS Management Console.
+
+Automate the release process:
+CodePipeline automatically executes the defined stages and actions when code changes are detected.
+
+Monitor the pipeline:
+Track the progress of your releases and identify any issues that may arise. 
+
+
+
+-------------------------------
+
+
+Ref Links:
+
+https://aws.amazon.com/devops/what-is-devops/
+
+https://docs.aws.amazon.com/whitepapers/latest/introduction-devops-aws/introduction-to-devops.html
+
+https://explore.skillbuilder.aws/learn/learning-plans/1703/plan
+
+https://accenture.percipio.com/courses/68c384a4-5708-4740-b745-cda60b67007f/videos/f1b85dc3-2074-4eab-9757-1ab3783c4244?sharelink=uFwhMHtRM8aa
+
+https://accenture.percipio.com/courses/2daab75f-616a-44a4-b786-e1682b120513/videos/e665f3c7-04b4-4eb4-a0c9-9b0d20f74e51
+
+

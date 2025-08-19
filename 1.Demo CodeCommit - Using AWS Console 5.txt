@@ -1,0 +1,237 @@
+Change the region to N.verginia
+
+
+CodeCommit:
+
+Step-1 Create a repository
+
+Go to CodeCommit and click on "Create repository"
+
+Enter the repository name -> repodemo
+
+Keep rest all default and click on "Create"
+
+
+
+
+Step-2 CodeCommit repo connection step for HTTPS(GRC)
+
+Go to below section of command, there you can see an option to create a new file and upload an existing file from local machine. Click on "Create file"
+
+In "code editor", enter text as " This is my test text file created"
+
+Enter the "File name" let say -> test.txt
+
+Enter the "Autor name" let say -> Shafi
+
+Enter the "Email address" let say -> shafiyoddin.shaik@accenture.com
+
+Click on "Commit changes"
+
+Now our file test.txt is created under "main" branch
+
+
+EDIT:
+In order to Edit this file click on "Edit" and update the text as "This is text test file is created"
+
+COMMIT the changes to Main:
+In order to commit the changes to the file,
+
+Enter the "Autor name" let say -> Shafi
+
+Enter the "Email address" let say -> shafiyoddin.shaik@accenture.com
+
+Click on "Commit changes"
+
+Now we have edited our main branch file test.txt
+
+However we don't want to edit our main branch file, for that we are creating a new branch and edit the file.
+
+
+
+
+Step-3 Create a Branch in your repository
+
+Go to your repository and in the left you can see "Branches". Click on it
+
+Click on "Create branch"
+
+Enter "Branch name" let say -> branch1
+
+In "Branch from" select "main" from drop down
+
+Click on "Create branch"
+
+NOTE: Here whatever content is there in main branch that is copied to branch1
+
+
+ 
+
+
+
+Step-4 Edit or add additional info to the branch created
+
+Go to your repository there you can see two branches,
+
+Main (Default branch)
+branch1
+
+Click on branch1 (In "reference" drop down branch1 is selected) there you can see a test.txt file which we want to edit now
+
+Click on "Edit" 
+
+Edit the existing file as "This is test text file added branch file" 
+
+Add new line of text as "In this branch1 is added"
+
+
+COMMIT the changes to branch1:
+
+Enter the "Autor name" let say -> Shafi
+
+Enter the "Email address" let say -> shafiyoddin.shaik@accenture.com
+
+Click on "Commit changes"
+
+
+
+
+Step-5 Merger barnch1 to Main branch [In order to add content from branch1 to main branch]
+
+Go to your repository there you can see "Create pull request" (It means pull the changes)
+
+Check the destination and source, destination is "main" and source is "branch1" (It means, it will send all changes which are in branch1 to main branch)
+
+First compare before merging, so click on "Compare"
+
+Below you can see the changes. Click on "split" radio button to split the text
+
+- sign before the text indicates it will be deleted
+
++ sign before the text indicates it will be added
+
+Click on "Create pull request" and Click on "Merge"
+
+You can see three types of merger, select default one "Fast forward merge"
+
+Select the checkbox "Delete source branch branch1 after merging"
+
+Click on "Merge pull request"
+
+In order to see the changes go to your repository there you can see only main branch with updated content
+
+If you want to see pull request activity, left pane, click on "Pull request" and from drop down select "Closed pull request", there you can see the details
+
+
+
+
+
+
+
+Step-6 How to create a file in a folder in a repository
+
+Go to your repository, there you can see an option to create a new file and upload an existing file from local machine. Click on "Create file"
+
+In the "Code editor" Enter the text as "This is a new file to implement folder structure"
+
+Enter the "File name" let say -> newfolder/newfile.txt
+
+Enter the "Autor name" let say -> Shafi
+
+Enter the "Email address" let say -> shafiyoddin.shaik@accenture.com
+
+Click on "Commit changes"
+
+
+
+
+
+
+
+
+---------------------------------------------------
+NOTES:
+
+HTTPS, SSH, and HTTPS(GRC) clone URLs:
+
+In AWS CodeCommit, the differences between HTTPS, SSH, and HTTPS(GRC) clone URLs primarily revolve around how you authenticate and connect to the repository. 
+
+- HTTPS uses Git credentials (either through IAM user or AWS CLI credential helper). 
+
+- SSH uses an SSH public/private key pair. 
+
+- HTTPS(GRC) is a more advanced method, often used with git-remote-codecommit and doesn't require setting up Git credentials, making it suitable for scenarios like using a root account or federated access. 
+
+
+
+Here's a more detailed breakdown:
+
+HTTPS:
+
+Authentication:
+Uses Git credentials, which can be either:
+IAM user credentials (with Git credentials configured)
+AWS CLI credential helper (which utilizes the AWS CLI's credentials)
+
+When to use:
+Suitable for most users who are comfortable with standard Git workflows and have their AWS CLI configured.
+
+Setup:
+Requires configuring Git credentials for your user in AWS IAM or using the AWS CLI credential helper. 
+
+
+
+
+
+SSH:
+
+Authentication: Uses an SSH public/private key pair.
+
+When to use: Useful for more security-conscious users or when interacting with CodeCommit from environments that don't easily support Git credentials.
+
+Setup: Requires generating an SSH key pair and uploading the public key to your AWS IAM user. 
+
+
+
+
+HTTPS(GRC):
+
+Authentication:
+Uses git-remote-codecommit, which handles the authentication and access using your IAM user credentials without requiring Git credentials setup. 
+
+When to use:
+Ideal for scenarios where you're using a root account, federated access, or temporary credentials, or when you want to avoid setting up Git credentials for each user. 
+
+Setup:
+Requires installing and configuring git-remote-codecommit and potentially configuring your AWS CLI. 
+
+
+-------------------------------
+
+Merge strategy:
+
+- Fast forward merger
+
+- Squash and merge
+
+- 3-way merge
+
+
+
+In Git, merge strategies determine how changes from two branches are combined. 
+
+"Fast-forward merge" is used when the target branch hasn't diverged from the source, simply updating the target branch's pointer to the source's latest commit. 
+
+"Squash and merge" combines all commits from the source branch into a single commit before merging. 
+
+"3-way merge" is used when branches have diverged and requires comparing three versions (the base, the source, and the target) to resolve conflicts. 
+
+
+
+
+
+
+
+
+
+

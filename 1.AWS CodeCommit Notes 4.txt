@@ -1,0 +1,117 @@
+
+
+AWS CodeCommit:
+
+- AWS CodeCommit is a fully managed source control service, hosted by Amazon Web Services (AWS), that allows developers to store and manage source code in the cloud. 
+
+- It's designed to enable secure, private, and scalable collaboration on code projects. 
+
+
+
+
+Key Features:
+
+Managed Source Control:
+CodeCommit handles the infrastructure, scaling, and maintenance of the Git repositories, freeing developers from managing the underlying systems. 
+
+Private and Secure:
+It allows users to create private Git repositories, ensuring that source code is accessible only to authorized individuals. 
+
+Collaboration:
+CodeCommit facilitates collaboration by providing features like pull requests, branching, and merging, allowing teams to work together on code effectively. 
+
+Integration with AWS Services:
+It integrates well with other AWS services, such as CodeBuild and CodeDeploy, enabling seamless CI/CD workflows. 
+
+Scalability and Reliability:
+CodeCommit is designed to handle large and complex repositories, ensuring reliable performance and availability. 
+
+Cost-Effective:
+Follows Pay-as-you-go pricing model 
+
+Security:
+CodeCommit uses HTTPS, SSH and HTTPS(GRC) for secure file transfers and encryption at rest using AWS Key Management Service (AWS KMS) with customer-specific keys. It also uses AWS Identity and Access Management (IAM) to control access to repositories. 
+
+In essence, AWS CodeCommit provides a scalable, secure, and managed way for teams to store, manage, and collaborate on source code in the AWS cloud. 
+
+
+
+
+Benefits of CodeCommit:
+
+Here are some of the benefits of using AWS CodeCommit:
+
+-It is a secure, highly scalable, and fully managed source control service.
+
+-It eliminates the need to manage your own source control infrastructure.
+
+-It provides a secure way to store and share code with your team.
+
+-It integrates with other AWS services, such as CodePipeline and CodeDeploy.
+
+-If you are looking for a secure and scalable way to host your source code, then AWS CodeCommit is a great option.
+
+
+
+
+
+
+Ref links:
+https://docs.aws.amazon.com/codecommit/latest/userguide/welcome.html
+
+
+
+
+
+
+
+NOTE:
+
+AWS CodeCommit is private Git repositories, featured by:
+
+-Fully managed, highly available.
+
+-Code only in AWS Cloud account (increased security and compliance).
+
+-Secure (encrypted, access control, etc.)
+.
+-Integrated with Jenkins/AWS CodeBuild/ other Continuous Integration (CI) tools.
+
+-Version control: is the ability to understand the various changes that happened to the code over time (and possibly roll-back), 
+ such as Git version control.
+
+-Collaboration with other developers.
+
+-Making sure that the code is backed-up somewhere.
+
+-Making sure that it is fully viewable and auditable.
+
+-No size limit on repositories (scale seamlessly).
+
+
+
+AWS CodeCommit works in this way:
+-The developers push the code often to their code repository and it can be expensive. 
+-The industry has several players that has Github (where Github offers a bunch of free public repositories), 
+ and also free one or paid private ones based on you are a company.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
